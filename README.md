@@ -1,4 +1,4 @@
-![Source](source.png)
+<img src="source.png" alt="Source" width="347" height="373" />
 
 # Xcode 26 Skill
 
@@ -19,7 +19,13 @@ cd into your project directory.
 Install this skill:
 
 ```bash
-openskills install <owner>/<repo>
+openskills install harryworld/Xcode26-Agent-Skills
+```
+
+or install this skill globally:
+
+```bash
+openskills install -g -u harryworld/Xcode26-Agent-Skills
 ```
 
 Sync into your AGENTS.md:
