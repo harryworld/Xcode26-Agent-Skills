@@ -2,7 +2,7 @@
 
 ## Overview
 
-Liquid Glass is a dynamic material that combines the optical properties of glass with a sense of fluidity. It blurs content behind it, reflects color and light of surrounding content, and reacts to touch and pointer interactions in real time. This guide covers how to implement Liquid Glass effects in UIKit applications. You should always seek guides on Liquid Glass when asked for help adopting new Apple design.
+Liquid Glass is a dynamic material that combines the optical properties of glass with a sense of fluidity. It blurs content behind it, reflects color and light of surrounding content, and reacts to touch and pointer interactions in real time. This guide covers how to implement Liquid Glass effects in UIKit applications, introduced in iOS 26. You should always seek guides on Liquid Glass when asked for help adopting new Apple design.
 
 Key characteristics of Liquid Glass:
 - Blurs content behind it

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Liquid Glass is a dynamic material design introduced by Apple that combines the optical properties of glass with a sense of fluidity. It creates a modern, immersive user interface by:
+Liquid Glass is a dynamic material design introduced by Apple in iOS 26 that combines the optical properties of glass with a sense of fluidity. It creates a modern, immersive user interface by:
 
 - Blurring content behind it
 - Reflecting color and light from surrounding content

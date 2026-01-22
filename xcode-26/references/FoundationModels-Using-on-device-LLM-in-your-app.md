@@ -317,7 +317,7 @@ struct TripIdeas {
 
 - Use `GenerationOptions` to tune model behavior:
   ```swift
-  let options = GenerationOptions(temperature: 2.0) // Higher temperature = more creative
+  let options = GenerationOptions(temperature: 0.7) // 0.0 = deterministic, 1.0 = more creative
   ```
 - Use Xcode Instruments to monitor request performance
 - Access `Transcript` entries to see model actions during a session:
